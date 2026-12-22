@@ -229,7 +229,7 @@ https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/ARAH_HEVC/wv-pr/manifest.mpd?
 #KODIPROP:inputstream.adaptive.license_key=6584d2f0fecbcf9c324ec9d65556bdc4:92a84ec97e2e18ebdb05e57914064534
 #EXTVLCOPT:http-user-agent=ShahidPlayer/5.10.0 (Linux;Android 11)
 https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/AAH_HEVC/wv-pr/manifest.mpd?begin=1777643503
-#EXTINF:-1 tvg-id="AlJazeeraArabic.uk" tvg-logo="https://upload.wikimedia.org/wikipedia/ar/thumb/7/71/Aljazeera.svg/960px-Aljazeera.svg.png" group-title="أخبار", Al Jazeera Arabic
+#EXTINF:-1 tvg-id="aljazeera.net" tvg-logo="https://upload.wikimedia.org/wikipedia/ar/thumb/7/71/Aljazeera.svg/960px-Aljazeera.svg.png" group-title="أخبار", Al Jazeera Arabic
 https://live-hls-web-aja-gcp.thehlive.com/AJA/index.m3u8
 #EXTINF:-1 tvg-id="Starz_bloombergasharqlive" tvg-logo="https://shahid.mbc.net/mediaObject/e2517a24-9ecb-4d64-a547-640c876b326c?height=auto&width=144&croppingPoint=&version=1&type=png" group-title="أخبار", الشرق
 #KODIPROP:inputstream.adaptive.license_type=clearkey
