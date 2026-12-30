@@ -39,6 +39,11 @@ https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/MBMS_HEVC/wv-pr/manifest.mpd?
 #KODIPROP:inputstream.adaptive.license_key=4da4fec209622c5da04762e8d2d2f1d7:4495168cf1a99038546b9d042dbe7c97
 #EXTVLCOPT:http-user-agent=ShahidPlayer/5.10.0 (Linux;Android 11)
 https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/MBMS2_HEVC/wv-pr/manifest.mpd?begin=1777643503
+#EXTINF:-1 tvg-id="STC_843081768164" tvg-logo="https://shahid.mbc.net/mediaObject/5a42f0e3-c699-49f8-a0f1-25b1d272a73c?height=auto&width=288&croppingPoint=&version=1&type=png" group-title="MBC", MBC Masr Comedy
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=7c31b78374cd569849758a56968b3e20:c0449fc631e4c8ad98f966049e6f4b12
+#EXTVLCOPT:http-user-agent=ShahidPlayer/5.10.0 (Linux;Android 11)
+https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/MBMSC_HEVC/wv-pr/manifest.mpd?begin=1777643503
 #EXTINF:-1 tvg-id="STC_92533800182" tvg-logo="https://shahid.mbc.net/mediaObject/dc80d00a-4769-48dc-a952-9e59d2d9d3b5?height=auto&width=288&croppingPoint=&version=1&type=png" group-title="MBC", MBC Max
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=0a414b719bade2acc124e22c042290f3:db84a5afa10a001dd73b094c14638212
