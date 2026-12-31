@@ -20,6 +20,8 @@ https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr/956eac069c78a35d4724
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-2/754931856515075b0aabf0e583495c68/index.m3u8
 #EXTINF:-1 tvg-id="Shahid_49923122575716" tvg-logo="https://shahid.mbc.net/mediaObject/82976f5e-20dd-4e81-8b4d-ee9bca41ca45?height=auto&width=288&croppingPoint=&version=1&type=png" group-title="MBC", MBC Masr Drama
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-drama/567b703c19ede6598222de81b0e4508b/index.m3u8
+#EXTINF:-1 tvg-id="Shahid_49924374765105" tvg-logo="https://shahid.mbc.net/mediaObject/5a42f0e3-c699-49f8-a0f1-25b1d272a73c?height=auto&width=288&croppingPoint=&version=1&type=png" group-title="MBC", MBC Masr Comedy
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-comedy/e679d8e092d1f9b5ac5546c6e07b4d06/index.m3u8
 #EXTINF:-1 tvg-id="Shahid_400924" tvg-logo="https://shahid.mbc.net/mediaObject/dc80d00a-4769-48dc-a952-9e59d2d9d3b5?height=auto&width=288&croppingPoint=&version=1&type=png" group-title="MBC", MBC Max
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=9f494797bdec4203aed785cc18901e5e:784c3fabbb87e741d7a4dcf13d03bc35
@@ -65,9 +67,9 @@ https://shd-gcp-live.lg.mncdn.com/live/bitmovin-thikrayat/8cfa8fe0c96275735745b8
 https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/DBO_HEVC/wv-pr/manifest.mpd
 #EXTINF:-1 tvg-id="STC_92533800185" tvg-logo="https://i.imgur.com/fNA00VF.png" group-title="UAE",National Geographic Abu Dhabi
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=b1e2ae3754ced9e9258a8df46d261390:bc42486b5253920abdd0cb3e727852f5
+#KODIPROP:inputstream.adaptive.license_key=3fdd8dd5726d51bea4ccc7358dc018f6:32fab75ba9b398946e8c3afa01917a8f
 #EXTVLCOPT:http-user-agent=ShahidPlayer/5.10.0 (Linux;Android 11)
-https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/NGAD_HEVC/wv-pr/manifest.mpd
+https://admn-live-cdn-lb.starzplayarabia.com/out/v1/admn_tv/national_geo/national_geo_dash_enc/index.mpd
 #EXTINF:-1 tvg-id="STC_92534824018" tvg-logo="https://i.imgur.com/HWgw7zn.png" group-title="مصرية", Al Nahar
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=d2a1a984b3f9587bfe450b4335f5f672:59487c0c415a995e9bd2d384d08871b4
